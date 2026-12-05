@@ -1,0 +1,7 @@
+{
+  "name": "leaflens",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LeafLens - AI plant disease detector with chat assistant",
+  "engines": { "node": ">=18" }
+}
