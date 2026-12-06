@@ -1,4 +1,22 @@
 # LeafLens – AI Plant Disease Detector
+## 🌐 Live Demo
+
+🚀 **Try LeafLens Live:** [https://astounding-beignet-e010a4.netlify.app/](PASTE_YOUR_NETLIFY_LIVE_URL_HERE)
+
+## 👩‍💻 Developer Details
+
+**Developed by:** [Veera Purnima Venkata]
+
+🎓 **Course:** Computer Science and Engineering (CSE)
+
+💻 **Project:** LeafLens – AI-Based Plant Disease Detection
+
+🌱 **Technologies Used:** HTML, CSS, JavaScript, Netlify Functions, Gemini AI
+
+🔗 **GitHub:** [25A31A05HJ](https://github.com/25A31A05HJ)
+
+✨ *Built with passion to help plants stay healthy!*
+# LeafLens – AI Plant Disease Detector
 
 Upload a leaf photo -> get likely disease, severity, treatments, prevention + a chat tutor (LeafBuddy).
 Multi-language answers (English, Telugu, Hindi, Tamil, Spanish).
