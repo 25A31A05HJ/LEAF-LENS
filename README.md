@@ -1,6 +1,6 @@
 # LeafLens – AI Plant Disease Detector
 ## 🌐 Live Demo
-🚀 **Try LeafLens Live:** [Click here to visit LeafLens](https://astounding-beignet-e010a4.netlify.app/)
+🚀 **Try LeafLens Live:** [https://astounding-beignet-e010a4.netlify.app/](https://astounding-beignet-e010a4.netlify.app/)
 
 
 # LeafLens – AI Plant Disease Detector
