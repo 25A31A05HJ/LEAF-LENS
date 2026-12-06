@@ -1,2 +1,9 @@
 # Local Netlify folder
 .netlify
+.env
+.env.*
+!.env.example
+node_modules/
+.netlify/
+list-models.js
+test-gemini.js
