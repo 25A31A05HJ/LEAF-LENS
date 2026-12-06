@@ -3,7 +3,6 @@
 
 🚀 **Try LeafLens Live:** [https://astounding-beignet-e010a4.netlify.app/](PASTE_YOUR_NETLIFY_LIVE_URL_HERE)
 
-✨ *Built with passion to help plants stay healthy!*
 # LeafLens – AI Plant Disease Detector
 
 Upload a leaf photo -> get likely disease, severity, treatments, prevention + a chat tutor (LeafBuddy).
