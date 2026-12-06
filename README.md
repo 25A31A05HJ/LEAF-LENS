@@ -29,7 +29,7 @@ netlify dev
 
 ## 👩‍💻 Developer Details
 
-**Developed by:** [Veera Purnima Venkata]
+**Developed by:** Veera Purnima Venkata
 
 🎓 **Course:** Computer Science and Engineering (CSE)
 
